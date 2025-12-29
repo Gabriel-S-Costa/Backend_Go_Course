@@ -1,4 +1,4 @@
-# backend_go_course
+# Go course API
 
 ## Objetivo
 Projeto de exemplo para uma API de e-commerce simples que demonstra:
