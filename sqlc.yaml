@@ -1,0 +1,12 @@
+version: "2"
+sql:
+  - engine: "postgresql"
+    queries: "./internal/adapters/postgresql/sqlc/queries.sql"
+    schema: "./internal/adapters/postgresql/migrations"
+    gen:
+      go:
+        package: "repo"
+        out: "./internal/adapters/postgresql/sqlc" # local onde será gerado o código Go do banco de dados.
+        sql_package: "pgx/v5" # driver de conexão com o banco de dados.
+        emit_json_tags: true
+        emit_interface: true # generate Querier interface (cria intefaces para usar DI nos testes)
